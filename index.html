@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ═══ SEO — Primary Meta ═══ -->
+  <title>Willyan Medeiros | Sites que Vendem Enquanto Você Dorme</title>
+  <meta name="description"
+    content="Criação de sites institucionais e landing pages de alta conversão. Design premium, performance otimizada e estratégia para transformar visitantes em clientes. Orçamento grátis.">
+  <meta name="author" content="Willyan Medeiros">
+  <meta name="theme-color" content="#07060b">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://willyanmedeiros.com/">
+
+  <!-- ═══ SEO — Open Graph ═══ -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Willyan Medeiros — Web Designer & Developer">
+  <meta property="og:title" content="Sites que Vendem Enquanto Você Dorme | Willyan Medeiros">
+  <meta property="og:description"
+    content="Design de alto impacto + código otimizado = mais clientes para o seu negócio. Orçamento grátis em 24h.">
+  <meta property="og:url" content="https://willyanmedeiros.com/">
+  <meta property="og:image" content="https://willyanmedeiros.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Willyan Medeiros — Criação de Sites e Landing Pages de Alta Conversão">
+
+  <!-- ═══ SEO — Twitter Card ═══ -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sites que Vendem Enquanto Você Dorme | Willyan Medeiros">
+  <meta name="twitter:description"
+    content="Design de alto impacto + código otimizado = mais clientes para o seu negócio.">
+  <meta name="twitter:image" content="https://willyanmedeiros.com/og-image.jpg">
+
+  <!-- ═══ SEO — Schema.org JSON-LD ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://willyanmedeiros.com/#website",
+        "url": "https://willyanmedeiros.com/",
+        "name": "Willyan Medeiros",
+        "description": "Criação de sites institucionais e landing pages de alta conversão",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://willyanmedeiros.com/#business",
+        "name": "Willyan Medeiros — Web Design & Development",
+        "url": "https://willyanmedeiros.com/",
+        "description": "Criação de sites institucionais, landing pages e design responsivo de alta performance para empresas que querem crescer online.",
+        "telephone": "+351912909430",
+        "email": "willyan_medeiros1997@hotmail.com",
+        "areaServed": ["PT", "BR"],
+        "serviceType": ["Web Design", "Landing Page", "Site Institucional", "SEO", "UI/UX Design"],
+        "priceRange": "€€",
+        "sameAs": [],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5",
+          "reviewCount": "50",
+          "bestRating": "5"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://willyanmedeiros.com/#person",
+        "name": "Willyan Medeiros",
+        "jobTitle": "Web Designer & Developer",
+        "url": "https://willyanmedeiros.com/",
+        "knowsAbout": ["Web Design", "Frontend Development", "UI/UX", "SEO", "Landing Pages", "React", "Next.js"]
+      }
+    ]
+  }
+  </script>
+
+  <!-- ═══ Performance — Preconnect & DNS Prefetch ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+
+  <!-- ═══ Fonts ═══ -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- ═══ Performance — GSAP + ScrollTrigger + Lenis ═══ -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+  <!-- ═══ Stylesheet ═══ -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__content">
+      <div class="preloader__logo">WM</div>
+      <div class="preloader__bar">
+        <div class="preloader__fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <!-- GRAIN -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo" aria-label="Willyan Medeiros — Voltar ao topo">
+        <span class="logo__mark">WM</span>
+      </a>
+      <nav class="header__nav" id="nav" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#servicos" class="nav__link" data-cursor="link">Serviços</a></li>
+          <li><a href="#processo" class="nav__link" data-cursor="link">Processo</a></li>
+          <li><a href="#depoimentos" class="nav__link" data-cursor="link">Resultados</a></li>
+          <li><a href="#contato" class="nav__link" data-cursor="link">Contato</a></li>
+        </ul>
+      </nav>
+      <a href="https://wa.me/351912909430?text=Ol%C3%A1!%20Vi%20o%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20gr%C3%A1tis."
+        class="btn btn--primary header__cta" target="_blank" rel="noopener noreferrer" data-cursor="action">
+        <span>Orçamento Grátis</span>
+      </a>
+      <button class="header__hamburger" id="menuToggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Menu mobile">
+      <ul class="mobile-menu__list">
+        <li><a href="#servicos" class="mobile-menu__link">Serviços</a></li>
+        <li><a href="#processo" class="mobile-menu__link">Processo</a></li>
+        <li><a href="#depoimentos" class="mobile-menu__link">Resultados</a></li>
+        <li><a href="#contato" class="mobile-menu__link">Contato</a></li>
+        <li>
+          <a href="https://wa.me/351912909430?text=Ol%C3%A1!%20Vi%20o%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20gr%C3%A1tis."
+            class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+            Orçamento Grátis →
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- ═══ HERO ═══ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__left">
+          <div class="hero__tag">
+            <span class="hero__tag-dot"></span>
+            Vagas limitadas para março
+          </div>
+          <h1 class="hero__title" data-split>
+            <span class="hero__line">Seus concorrentes</span>
+            <span class="hero__line hero__line--accent">já têm site.</span>
+            <span class="hero__line">E você?</span>
+          </h1>
+          <p class="hero__sub">
+            Cada dia sem um site profissional são clientes que escolhem outro.<br>
+            Eu crio sites que vendem por si — enquanto você foca no que importa.
+          </p>
+          <div class="hero__ctas">
+            <a href="https://wa.me/351912909430?text=Ol%C3%A1!%20Vi%20o%20seu%20site%20e%20quero%20um%20or%C3%A7amento%20gr%C3%A1tis."
+              class="btn btn--primary btn--xl" target="_blank" rel="noopener noreferrer" data-cursor="action"
+              data-magnetic>
+              <span>Quero Meu Site Agora</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+            <a href="#servicos" class="btn btn--ghost btn--xl" data-cursor="action" data-magnetic>
+              <span>Ver o que ganho</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3D FLOATING MOCKUP -->
+        <div class="hero__mockup" data-float aria-hidden="true">
+          <div class="mockup__glow"></div>
+          <div class="mockup__browser" data-tilt>
+            <!-- Browser Chrome -->
+            <div class="mockup__chrome">
+              <div class="mockup__dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="mockup__url">
+                <span>willyanmedeiros.com</span>
+              </div>
+            </div>
+            <!-- Mini Site Preview -->
+            <div class="mockup__screen">
+              <div class="mockup__site">
+                <div class="ms__nav">
+                  <div class="ms__logo"></div>
+                  <div class="ms__links">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="ms__hero">
+                  <div class="ms__title"></div>
+                  <div class="ms__title ms__title--short"></div>
+                  <div class="ms__subtitle"></div>
+                  <div class="ms__btn"></div>
+                </div>
+                <div class="ms__cards">
+                  <div class="ms__card">
+                    <div class="ms__card-icon"></div>
+                    <div class="ms__card-line"></div>
+                    <div class="ms__card-line ms__card-line--short"></div>
+                  </div>
+                  <div class="ms__card">
+                    <div class="ms__card-icon"></div>
+                    <div class="ms__card-line"></div>
+                    <div class="ms__card-line ms__card-line--short"></div>
+                  </div>
+                  <div class="ms__card">
+                    <div class="ms__card-icon"></div>
+                    <div class="ms__card-line"></div>
+                    <div class="ms__card-line ms__card-line--short"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Floating phone -->
+          <div class="mockup__phone" data-tilt>
+            <div class="mp__notch"></div>
+            <div class="mp__content">
+              <div class="mp__nav"></div>
+              <div class="mp__title"></div>
+              <div class="mp__text"></div>
+              <div class="mp__text mp__text--short"></div>
+              <div class="mp__btn"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══ MARQUEE ═══ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Sites que Vendem</span><span class="marquee__sep">◆</span>
+        <span>Landing Pages</span><span class="marquee__sep">◆</span>
+        <span>Design Premium</span><span class="marquee__sep">◆</span>
+        <span>Alta Conversão</span><span class="marquee__sep">◆</span>
+        <span>Performance A+</span><span class="marquee__sep">◆</span>
+        <span>SEO Incluído</span><span class="marquee__sep">◆</span>
+        <span>Sites que Vendem</span><span class="marquee__sep">◆</span>
+        <span>Landing Pages</span><span class="marquee__sep">◆</span>
+        <span>Design Premium</span><span class="marquee__sep">◆</span>
+        <span>Alta Conversão</span><span class="marquee__sep">◆</span>
+        <span>Performance A+</span><span class="marquee__sep">◆</span>
+        <span>SEO Incluído</span><span class="marquee__sep">◆</span>
+      </div>
+    </div>
+
+    <!-- ═══ SERVICES ═══ -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="section__eyebrow" data-reveal>O problema que eu resolvo</div>
+        <h2 class="section__heading" data-reveal>
+          Sem site, você é <em>invisível</em>
+        </h2>
+        <div class="services__grid">
+          <article class="svc" data-reveal data-tilt>
+            <span class="svc__num">01</span>
+            <div class="svc__icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"
+                aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3 class="svc__title">Sites que Trabalham 24/7</h3>
+            <p class="svc__desc">O seu melhor vendedor nunca dorme. Um site institucional bem feito transmite
+              credibilidade instantânea e converte visitantes em contactos — mesmo às 3 da manhã.</p>
+          </article>
+          <article class="svc" data-reveal data-tilt>
+            <span class="svc__num">02</span>
+            <div class="svc__icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"
+                aria-hidden="true">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3 class="svc__title">Landing Pages que Convertem</h3>
+            <p class="svc__desc">Não basta ter tráfego — precisa converter. As minhas landing pages são máquinas de
+              conversão: cada frase, cada botão, cada pixel é pensado para guiar o visitante até a ação.</p>
+          </article>
+          <article class="svc" data-reveal data-tilt>
+            <span class="svc__num">03</span>
+            <div class="svc__icon">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"
+                aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </div>
+            <h3 class="svc__title">Perfeito no Telemóvel</h3>
+            <p class="svc__desc">78% dos seus clientes vão ver o site no telemóvel. Se não funcionar lá, perdeu-os.
+              Mobile-first, rápido e impecável em qualquer ecrã.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ABOUT / STATS ═══ -->
+    <section class="section about" id="sobre">
+      <div class="container about__layout">
+        <div class="about__text">
+          <div class="section__eyebrow" data-reveal>Por que eu e não outro?</div>
+          <h2 class="section__heading" data-reveal>
+            Enquanto outros colam templates,<br><em>eu crio do zero.</em>
+          </h2>
+          <p class="about__desc" data-reveal>
+            A maioria dos "web designers" pega num template de €29, muda as cores e cobra €2.000.
+            Eu não. Cada pixel do seu site é desenhado e codificado à medida —
+            porque o seu negócio não é genérico, e o seu site também não deveria ser.
+          </p>
+          <div class="about__checks" data-reveal>
+            <div class="check"><span class="check__icon">✦</span> Código limpo, rápido e escalável</div>
+            <div class="check"><span class="check__icon">✦</span> Tecnologias de 2026 (não de 2015)</div>
+            <div class="check"><span class="check__icon">✦</span> Suporte pós-entrega incluído — sem custo extra</div>
+          </div>
+        </div>
+        <div class="about__numbers">
+          <div class="stat" data-reveal data-tilt>
+            <span class="stat__value" data-count="50">0</span>
+            <span class="stat__plus">+</span>
+            <span class="stat__label">Projetos entregues</span>
+          </div>
+          <div class="stat" data-reveal data-tilt>
+            <span class="stat__value" data-count="100">0</span>
+            <span class="stat__plus">%</span>
+            <span class="stat__label">Clientes satisfeitos</span>
+          </div>
+          <div class="stat" data-reveal data-tilt>
+            <span class="stat__value" data-count="24">0</span>
+            <span class="stat__plus">h</span>
+            <span class="stat__label">Resposta garantida</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ PROCESS ═══ -->
+    <section class="section process" id="processo">
+      <div class="container">
+        <div class="section__eyebrow" data-reveal>Simples e sem stress</div>
+        <h2 class="section__heading" data-reveal>
+          Do zero ao seu site em <em>4 passos</em>
+        </h2>
+        <div class="process__timeline">
+          <div class="step" data-reveal>
+            <div class="step__marker"><span>01</span></div>
+            <div class="step__body">
+              <h3 class="step__title">Conversa Gratuita (15 min)</h3>
+              <p class="step__desc">Fala-me do seu negócio, dos seus objetivos e do que precisa. Sem compromisso, sem
+                pressão. Só uma conversa para perceber como posso ajudar.</p>
+            </div>
+          </div>
+          <div class="step" data-reveal>
+            <div class="step__marker"><span>02</span></div>
+            <div class="step__body">
+              <h3 class="step__title">Design Personalizado</h3>
+              <p class="step__desc">Crio uma proposta visual única, alinhada com a identidade da sua marca. Você aprova
+                antes de avançar — sem surpresas.</p>
+            </div>
+          </div>
+          <div class="step" data-reveal>
+            <div class="step__marker"><span>03</span></div>
+            <div class="step__body">
+              <h3 class="step__title">Desenvolvimento Rápido</h3>
+              <p class="step__desc">Codifico com as tecnologias mais atuais. Site rápido, seguro, otimizado para Google
+                e pronto para receber clientes.</p>
+            </div>
+          </div>
+          <div class="step" data-reveal>
+            <div class="step__marker"><span>04</span></div>
+            <div class="step__body">
+              <h3 class="step__title">Lançamento + Suporte</h3>
+              <p class="step__desc">Lanço o site, configuro tudo e acompanho. Se precisar de ajuda depois? Estou cá.
+                Suporte incluído sem custo extra.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ MARQUEE 2 ═══ -->
+    <div class="marquee marquee--reverse" aria-hidden="true">
+      <div class="marquee__track">
+        <span>React</span><span class="marquee__sep">◆</span>
+        <span>Next.js</span><span class="marquee__sep">◆</span>
+        <span>TypeScript</span><span class="marquee__sep">◆</span>
+        <span>Tailwind</span><span class="marquee__sep">◆</span>
+        <span>Figma</span><span class="marquee__sep">◆</span>
+        <span>Vercel</span><span class="marquee__sep">◆</span>
+        <span>GSAP</span><span class="marquee__sep">◆</span>
+        <span>Node.js</span><span class="marquee__sep">◆</span>
+        <span>React</span><span class="marquee__sep">◆</span>
+        <span>Next.js</span><span class="marquee__sep">◆</span>
+        <span>TypeScript</span><span class="marquee__sep">◆</span>
+        <span>Tailwind</span><span class="marquee__sep">◆</span>
+        <span>Figma</span><span class="marquee__sep">◆</span>
+        <span>Vercel</span><span class="marquee__sep">◆</span>
+        <span>GSAP</span><span class="marquee__sep">◆</span>
+        <span>Node.js</span><span class="marquee__sep">◆</span>
+      </div>
+    </div>
+
+    <!-- ═══ CTA MID ═══ -->
+    <section class="section cta-mid">
+      <div class="cta-mid__glow" aria-hidden="true"></div>
+      <div class="container cta-mid__content">
+        <h2 class="cta-mid__title" data-reveal>
+          Cada dia sem site são<br><em>clientes que vão para o concorrente</em>
+        </h2>
+        <p class="cta-mid__sub" data-reveal>Não precisa decidir agora. Mas precisa saber quanto está a perder. Uma
+          conversa de 15 minutos muda tudo.</p>
+        <a href="https://wa.me/351912909430?text=Ol%C3%A1!%20Quero%20saber%20quanto%20estou%20a%20perder%20sem%20um%20site%20profissional."
+          class="btn btn--primary btn--xl btn--glow" target="_blank" rel="noopener noreferrer" data-cursor="action"
+          data-magnetic data-reveal>
+          <span>Descubra Quanto Está a Perder</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            aria-hidden="true">
+            <line x1="7" y1="17" x2="17" y2="7" />
+            <polyline points="7 7 17 7 17 17" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══ TESTIMONIALS ═══ -->
+    <section class="section testimonials" id="depoimentos">
+      <div class="container">
+        <div class="section__eyebrow" data-reveal>Resultados reais</div>
+        <h2 class="section__heading" data-reveal>
+          Não acredite em mim. <em>Acredite neles.</em>
+        </h2>
+        <div class="testimonials__row">
+          <blockquote class="quote" data-reveal data-tilt>
+            <p class="quote__text">"Antes do site, recebíamos 3 contactos por mês. Agora são mais de 40. O investimento
+              pagou-se no primeiro mês. Devia ter feito isto há anos."</p>
+            <footer class="quote__footer">
+              <div class="quote__avatar">MC</div>
+              <div>
+                <cite class="quote__name">Maria Costa</cite>
+                <span class="quote__role">CEO, Studio Belle — +1.200% contactos</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="quote" data-reveal data-tilt>
+            <p class="quote__text">"Entendeu o nosso negócio melhor do que nós. A landing page converteu 3x mais do que
+              a anterior. Recomendo a qualquer empresa que quer resultados a sério."</p>
+            <footer class="quote__footer">
+              <div class="quote__avatar">RS</div>
+              <div>
+                <cite class="quote__name">Ricardo Santos</cite>
+                <span class="quote__role">Fundador, Tech Solutions — 3x mais leads</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="quote" data-reveal data-tilt>
+            <p class="quote__text">"Tivemos um aumento de 340% nas visitas logo na primeira semana. O design é tão bom
+              que os nossos clientes perguntam quem fez. Premium mesmo."</p>
+            <footer class="quote__footer">
+              <div class="quote__avatar">AF</div>
+              <div>
+                <cite class="quote__name">Ana Ferreira</cite>
+                <span class="quote__role">Marketing, Clinic Pro — +340% visitas</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section class="section contact" id="contato">
+      <div class="container">
+        <div class="section__eyebrow" data-reveal>Dê o primeiro passo</div>
+        <h2 class="section__heading" data-reveal>
+          A conversa é <em>grátis</em>. Os resultados, <em>garantidos.</em>
+        </h2>
+        <div class="contact__cards">
+          <a href="mailto:willyan_medeiros1997@hotmail.com" class="c-card" data-reveal data-tilt data-cursor="action">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            <strong>Email</strong>
+            <span>willyan_medeiros1997@hotmail.com</span>
+          </a>
+          <a href="https://wa.me/351912909430?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20gr%C3%A1tis%20para%20o%20meu%20site."
+            class="c-card" data-reveal data-tilt data-cursor="action" target="_blank" rel="noopener noreferrer">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.81.36 1.6.7 2.34a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.74.33 1.53.57 2.34.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <strong>WhatsApp</strong>
+            <span>Resposta em menos de 2h</span>
+          </a>
+          <a href="https://wa.me/351912909430?text=Quero%20agendar%20uma%20conversa%20gr%C3%A1tis%20de%2015%20minutos."
+            class="c-card" data-reveal data-tilt data-cursor="action" target="_blank" rel="noopener noreferrer">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <strong>Conversa Grátis</strong>
+            <span>15 minutos que valem milhares</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <span class="logo__mark">WM</span>
+        <span class="footer__copy">&copy; 2026 Willyan Medeiros — Todos os direitos reservados</span>
+      </div>
+      <div class="footer__links">
+        <a href="#servicos">Serviços</a>
+        <a href="#processo">Processo</a>
+        <a href="#depoimentos">Resultados</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
