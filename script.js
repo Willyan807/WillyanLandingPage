@@ -228,66 +228,70 @@
                         document.querySelectorAll('.nav__link').forEach(link => {
                             link.classList.toggle('nav__link--active', link.getAttribute('href') === '#' + id);
                         });
-
-                        // GSAP Cleanup
-                        window.addEventListener('unload', () => {
-                            ScrollTrigger.getAll().forEach(t => t.kill());
-                        });
                     }
+                }
+            });
+        });
 
-                    /* ── COUNTER ANIMATION ───────────────────────────────── */
-                    function animateCounter(el) {
-                        const target = parseInt(el.getAttribute('data-count'), 10);
-                        const duration = 2200;
-                        const start = performance.now();
+        // GSAP Cleanup
+        window.addEventListener('unload', () => {
+            ScrollTrigger.getAll().forEach(t => t.kill());
+        });
+    }
 
-                        function easeOutExpo(t) { return t === 1 ? 1 : 1 - Math.pow(2, -10 * t); }
+    /* ── COUNTER ANIMATION ───────────────────────────────── */
+    function animateCounter(el) {
+        const target = parseInt(el.getAttribute('data-count'), 10);
+        const duration = 2200;
+        const start = performance.now();
 
-                        function update(now) {
-                            const elapsed = now - start;
-                            const progress = Math.min(elapsed / duration, 1);
-                            el.textContent = Math.round(easeOutExpo(progress) * target);
-                            if (progress < 1) requestAnimationFrame(update);
-                        }
-                        requestAnimationFrame(update);
-                    }
+        function easeOutExpo(t) { return t === 1 ? 1 : 1 - Math.pow(2, -10 * t); }
 
-                    // Counter observers
-                    const counterObserver = new IntersectionObserver((entries) => {
-                        entries.forEach(entry => {
-                            if (entry.isIntersecting) {
-                                animateCounter(entry.target);
-                                counterObserver.unobserve(entry.target);
-                            }
-                        });
-                    }, { threshold: 0.5 });
+        function update(now) {
+            const elapsed = now - start;
+            const progress = Math.min(elapsed / duration, 1);
+            el.textContent = Math.round(easeOutExpo(progress) * target);
+            if (progress < 1) requestAnimationFrame(update);
+        }
+        requestAnimationFrame(update);
+    }
 
-                    document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
+    // Counter observers
+    const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounter(entry.target);
+                counterObserver.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
 
-                    /* ── FALLBACK REVEAL (no GSAP) ───────────────────────── */
-                    function fallbackReveal() {
-                        // Show hero immediately
-                        document.querySelectorAll('.hero__tag,.hero__line,.hero__sub,.hero__ctas,.hero__scroll').forEach(el => {
-                            el.style.opacity = '1';
-                            el.style.transform = 'none';
-                        });
+    document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
 
-                        const observer = new IntersectionObserver((entries) => {
-                            entries.forEach(entry => {
-                                if (entry.isIntersecting) {
-                                    entry.target.style.opacity = '1';
-                                    entry.target.style.transform = 'translateY(0)';
-                                    entry.target.style.transition = 'opacity 0.6s cubic-bezier(.16,1,.3,1), transform 0.6s cubic-bezier(.16,1,.3,1)';
-                                    observer.unobserve(entry.target);
-                                }
-                            });
-                        }, { threshold: 0.1 });
+    /* ── FALLBACK REVEAL (no GSAP) ───────────────────────── */
+    function fallbackReveal() {
+        // Show hero immediately
+        document.querySelectorAll('.hero__tag,.hero__line,.hero__sub,.hero__ctas,.hero__scroll').forEach(el => {
+            el.style.opacity = '1';
+            el.style.transform = 'none';
+        });
 
-                        document.querySelectorAll('[data-reveal]').forEach(el => {
-                            el.style.opacity = '0';
-                            el.style.transform = 'translateY(30px)';
-                            observer.observe(el);
-                        });
-                    }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    entry.target.style.transition = 'opacity 0.6s cubic-bezier(.16,1,.3,1), transform 0.6s cubic-bezier(.16,1,.3,1)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
 
-                })();
+        document.querySelectorAll('[data-reveal]').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            observer.observe(el);
+        });
+    }
+
+})();
