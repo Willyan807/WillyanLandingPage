@@ -1126,15 +1126,17 @@ button {
 
 .project__title {
   font-family: 'Syne', sans-serif;
-  font-size: clamp(3rem, 6vw, 5rem);
+  font-size: clamp(2.2rem, 9vw, 5rem);
   font-weight: 800;
   line-height: 0.9;
   text-transform: uppercase;
   letter-spacing: -0.02em;
   margin-bottom: 24px;
+  overflow-wrap: break-word;
+  word-break: break-word;
   /* Brutalist Stroke Effect */
   color: transparent;
-  -webkit-text-stroke: 1px var(--text-main);
+  -webkit-text-stroke: 1px var(--text-main, #edebf4);
   transition: color 0.4s ease;
 }
 
