@@ -1,0 +1,7 @@
+{
+  "name": "willyan-landing-page",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npx -y serve ."
+  }
+}
