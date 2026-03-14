@@ -69,10 +69,10 @@ button {
   --bg2: #0d0b15;
   --bg3: #13102a;
   --bg4: #1a1640;
-  --purple: #a855f7;
-  --purple-l: #c084fc;
-  --purple-d: #7c3aed;
-  --purple-deep: #4c1d95;
+  --purple: #2E5BFF;
+  --purple-l: #5C84FF;
+  --purple-d: #1A47E5;
+  --purple-deep: #0F2C8C;
   --white: #edebf4;
   --muted: #8a82a0;
   --dim: #524d66;
@@ -161,8 +161,35 @@ button {
   background: rgba(7, 6, 11, .88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(168, 85, 247, .08);
+  border-bottom: 1px solid rgba(46, 91, 255, .08);
   padding: 10px 0
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer__socials {
+  display: flex;
+  gap: 16px;
+}
+
+.footer__socials a {
+  color: var(--muted);
+  transition: color .3s var(--ease), transform .3s var(--ease);
+}
+
+.footer__socials a:hover {
+  color: var(--purple-l);
+  transform: translateY(-3px);
+}
+
+::selection {
+  z-index: 1001
 }
 
 .header__inner {
@@ -381,14 +408,14 @@ button {
 
 .btn--primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 40px rgba(168, 85, 247, .3)
+  box-shadow: 0 0 40px rgba(46, 91, 255, .3)
 }
 
 .btn--ghost {
   padding: 14px 28px;
   font-size: .92rem;
   color: var(--white);
-  border-color: rgba(168, 85, 247, .25)
+  border-color: rgba(46, 91, 255, .25)
 }
 
 .btn--ghost:hover {
@@ -403,11 +430,11 @@ button {
 }
 
 .btn--glow {
-  box-shadow: 0 0 30px rgba(168, 85, 247, .2)
+  box-shadow: 0 0 30px rgba(46, 91, 255, .2)
 }
 
 .btn--glow:hover {
-  box-shadow: 0 0 60px rgba(168, 85, 247, .35)
+  box-shadow: 0 0 60px rgba(46, 91, 255, .35)
 }
 
 /* ── HERO ─────────────────────────────────────────────── */
@@ -422,8 +449,8 @@ button {
 .hero__bg-grid {
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(rgba(168, 85, 247, .04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(168, 85, 247, .04) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(46, 91, 255, .04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46, 91, 255, .04) 1px, transparent 1px);
   background-size: 80px 80px;
   mask-image: radial-gradient(ellipse at 50% 40%, black 10%, transparent 70%);
   -webkit-mask-image: radial-gradient(ellipse at 50% 40%, black 10%, transparent 70%)
@@ -442,7 +469,7 @@ button {
   height: 450px;
   top: 10%;
   left: 20%;
-  background: radial-gradient(circle, rgba(168, 85, 247, .15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(46, 91, 255, .15) 0%, transparent 70%);
   animation: orbFloat 12s ease-in-out infinite;
 }
 
@@ -451,7 +478,7 @@ button {
   height: 300px;
   bottom: 20%;
   right: 10%;
-  background: radial-gradient(circle, rgba(168, 85, 247, .1) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(46, 91, 255, .1) 0%, transparent 70%);
   animation: orbFloat 10s ease-in-out infinite 3s;
   will-change: transform;
 }
@@ -469,8 +496,8 @@ button {
   font-weight: 500;
   color: var(--purple-l);
   padding: 8px 16px;
-  border: 1px solid rgba(168, 85, 247, .2);
-  background: rgba(168, 85, 247, .05);
+  border: 1px solid rgba(46, 91, 255, .2);
+  background: rgba(46, 91, 255, .05);
   margin-bottom: 32px;
   letter-spacing: .04em;
   opacity: 0;
@@ -587,7 +614,7 @@ button {
   transform: translate(-50%, -50%);
   width: 350px;
   height: 350px;
-  background: radial-gradient(circle, rgba(168, 85, 247, .15), transparent 70%);
+  background: radial-gradient(circle, rgba(46, 91, 255, .15), transparent 70%);
   border-radius: 50%;
   filter: blur(40px);
   pointer-events: none
@@ -598,12 +625,12 @@ button {
   position: relative;
   z-index: 2;
   background: var(--bg3);
-  border: 1px solid rgba(168, 85, 247, .12);
+  border: 1px solid rgba(46, 91, 255, .12);
   border-radius: 10px;
   overflow: hidden;
   box-shadow:
     0 20px 60px rgba(0, 0, 0, .4),
-    0 0 40px rgba(168, 85, 247, .08);
+    0 0 40px rgba(46, 91, 255, .08);
   transform: perspective(800px) rotateY(-8deg) rotateX(4deg);
   animation: mockupFloat 6s ease-in-out infinite;
   transition: transform .4s var(--ease);
@@ -617,7 +644,7 @@ button {
   gap: 10px;
   padding: 10px 14px;
   background: rgba(7, 6, 11, .6);
-  border-bottom: 1px solid rgba(168, 85, 247, .08)
+  border-bottom: 1px solid rgba(46, 91, 255, .08)
 }
 
 .mockup__dots {
@@ -686,7 +713,7 @@ button {
 .ms__links span {
   width: 24px;
   height: 4px;
-  background: rgba(168, 85, 247, .15);
+  background: rgba(46, 91, 255, .15);
   border-radius: 2px
 }
 
@@ -710,7 +737,7 @@ button {
 .ms__subtitle {
   height: 4px;
   width: 70%;
-  background: rgba(168, 85, 247, .1);
+  background: rgba(46, 91, 255, .1);
   border-radius: 2px;
   margin-top: 10px;
   margin-bottom: 12px
@@ -733,15 +760,15 @@ button {
 
 .ms__card {
   padding: 10px 8px;
-  background: rgba(168, 85, 247, .04);
-  border: 1px solid rgba(168, 85, 247, .06);
+  background: rgba(46, 91, 255, .04);
+  border: 1px solid rgba(46, 91, 255, .06);
   border-radius: 4px
 }
 
 .ms__card-icon {
   width: 14px;
   height: 14px;
-  background: rgba(168, 85, 247, .2);
+  background: rgba(46, 91, 255, .2);
   border-radius: 3px;
   margin-bottom: 8px
 }
@@ -767,11 +794,11 @@ button {
   width: 100px;
   padding: 6px;
   background: var(--bg3);
-  border: 1px solid rgba(168, 85, 247, .15);
+  border: 1px solid rgba(46, 91, 255, .15);
   border-radius: 12px;
   box-shadow:
     0 16px 48px rgba(0, 0, 0, .5),
-    0 0 30px rgba(168, 85, 247, .08);
+    0 0 30px rgba(46, 91, 255, .08);
   transform: perspective(600px) rotateY(12deg) rotateX(-6deg);
   animation: mockupFloat 6s ease-in-out infinite 1.5s;
   transition: transform .4s var(--ease)
@@ -794,7 +821,7 @@ button {
 .mp__nav {
   height: 3px;
   width: 40%;
-  background: rgba(168, 85, 247, .2);
+  background: rgba(46, 91, 255, .2);
   border-radius: 2px;
   margin-bottom: 10px
 }
@@ -843,8 +870,8 @@ button {
 /* ── MARQUEE ──────────────────────────────────────────── */
 .marquee {
   overflow: hidden;
-  border-top: 1px solid rgba(168, 85, 247, .08);
-  border-bottom: 1px solid rgba(168, 85, 247, .08);
+  border-top: 1px solid rgba(46, 91, 255, .08);
+  border-bottom: 1px solid rgba(46, 91, 255, .08);
   padding: 18px 0;
   background: var(--bg2)
 }
@@ -921,7 +948,7 @@ button {
   position: relative;
   padding: 40px 32px;
   background: var(--bg3);
-  border: 1px solid rgba(168, 85, 247, .06);
+  border: 1px solid rgba(46, 91, 255, .06);
   transition: border-color .4s var(--ease), box-shadow .4s var(--ease), transform .4s var(--ease);
   overflow: hidden;
   transform-style: preserve-3d;
@@ -932,7 +959,7 @@ button {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(168, 85, 247, .05) 0%, transparent 60%);
+  background: linear-gradient(135deg, rgba(46, 91, 255, .05) 0%, transparent 60%);
   opacity: 0;
   transition: opacity .4s var(--ease)
 }
@@ -942,8 +969,8 @@ button {
 }
 
 .svc:hover {
-  border-color: rgba(168, 85, 247, .2);
-  box-shadow: 0 0 50px rgba(168, 85, 247, .08)
+  border-color: rgba(46, 91, 255, .2);
+  box-shadow: 0 0 50px rgba(46, 91, 255, .08)
 }
 
 .svc__num {
@@ -954,7 +981,7 @@ button {
   font-size: 3rem;
   font-weight: 800;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(168, 85, 247, .15);
+  -webkit-text-stroke: 1px rgba(46, 91, 255, .15);
   line-height: 1
 }
 
@@ -1024,7 +1051,7 @@ button {
 .stat {
   padding: 32px 24px;
   background: var(--bg3);
-  border: 1px solid rgba(168, 85, 247, .06);
+  border: 1px solid rgba(46, 91, 255, .06);
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -1043,7 +1070,7 @@ button {
 }
 
 .stat:hover {
-  border-color: rgba(168, 85, 247, .2)
+  border-color: rgba(46, 91, 255, .2)
 }
 
 .stat__value {
@@ -1226,7 +1253,7 @@ button {
 
 .step:hover .step__marker {
   border-color: var(--purple);
-  background: rgba(168, 85, 247, .08)
+  background: rgba(46, 91, 255, .08)
 }
 
 .step__title {
@@ -1258,7 +1285,7 @@ button {
   transform: translate(-50%, -50%);
   width: 500px;
   height: 400px;
-  background: radial-gradient(ellipse, rgba(168, 85, 247, .1), transparent 70%);
+  background: radial-gradient(ellipse, rgba(46, 91, 255, .1), transparent 70%);
   pointer-events: none
 }
 
@@ -1294,12 +1321,12 @@ button {
 .quote {
   padding: 36px 28px;
   background: var(--bg3);
-  border: 1px solid rgba(168, 85, 247, .06);
+  border: 1px solid rgba(46, 91, 255, .06);
   transition: border-color .4s var(--ease), transform .4s var(--ease)
 }
 
 .quote:hover {
-  border-color: rgba(168, 85, 247, .2)
+  border-color: rgba(46, 91, 255, .2)
 }
 
 .quote__text {
@@ -1365,15 +1392,15 @@ button {
   gap: 8px;
   padding: 36px 24px;
   background: var(--bg3);
-  border: 1px solid rgba(168, 85, 247, .06);
+  border: 1px solid rgba(46, 91, 255, .06);
   text-align: center;
   transition: all .4s var(--ease)
 }
 
 .c-card:hover {
-  border-color: rgba(168, 85, 247, .2);
+  border-color: rgba(46, 91, 255, .2);
   transform: translateY(-4px);
-  box-shadow: 0 0 40px rgba(168, 85, 247, .1)
+  box-shadow: 0 0 40px rgba(46, 91, 255, .1)
 }
 
 .c-card svg {
@@ -1395,7 +1422,7 @@ button {
 /* ── FOOTER ───────────────────────────────────────────── */
 .footer {
   padding: 32px 0;
-  border-top: 1px solid rgba(168, 85, 247, .06)
+  border-top: 1px solid rgba(46, 91, 255, .06)
 }
 
 .footer__inner {
@@ -1683,6 +1710,44 @@ html {
 }
 
 ::selection {
-  background: rgba(168, 85, 247, .3);
+  background: rgba(46, 91, 255, .3);
   color: #fff
+}
+
+/* ── WHATSAPP FLOAT ───────────────────────────────────── */
+.whatsapp-float {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background: #25d366;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, .4);
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1) translateY(-5px);
+  box-shadow: 0 8px 30px rgba(37, 211, 102, .6);
+  color: #fff;
+}
+
+.whatsapp-float svg {
+  width: 28px;
+  height: 28px;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-float {
+    bottom: 20px;
+    right: 20px;
+    width: 54px;
+    height: 54px;
+  }
 }
